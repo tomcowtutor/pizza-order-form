@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Pizza Order Form</title>
+  </head>
+  <body>
+    <h2>Order Your Pizza</h2>
+    <form>
+      <label for="name">Name:</label><br />
+      <input type="text" id="name" name="name" /><br /><br />
+      <fieldset>
+        <legend>Pizza Size</legend>
+        <select id="size" name="size">
+          <option value="small">Small</option>
+          <option value="medium">Medium</option>
+          <option value="large">Large</option>
+        </select>
+      </fieldset>
+      <br />
+      <fieldset>
+        <legend>Toppings</legend>
+        <input
+          type="checkbox"
+          id="pepperoni"
+          name="topping"
+          value="pepperoni"
+        />
+        <label for="pepperoni">Pepperoni</label><br />
+        <input
+          type="checkbox"
+          id="mushrooms"
+          name="topping"
+          value="mushrooms"
+        />
+        <label for="mushrooms">Mushrooms</label><br />
+        <input type="checkbox" id="onions" name="topping" value="onions" />
+        <label for="onions">Onions</label><br />
+      </fieldset>
+      <br />
+      <fieldset>
+        <legend>Crust Type</legend>
+        <input type="radio" id="thin" name="crust" value="thin" />
+        <label for="thin">Thin</label><br />
+        <input type="radio" id="thick" name="crust" value="thick" />
+        <label for="thick">Thick</label><br />
+        <input type="radio" id="stuffed" name="crust" value="stuffed" />
+        <label for="stuffed">Stuffed</label><br />
+      </fieldset>
+      <br />
+      <button type="submit">Place Order</button>
+    </form>
+  </body>
+</html>
